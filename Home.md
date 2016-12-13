@@ -17,3 +17,6 @@ Where
  * **basedir** is the project basedir, as an absolute file path (/home/cmarchand/devel/myproject)
  * **sources** is a **basedir** relative path to source directory where XSL are
 
+#Warning
+
+It seems this release does not works under Windows. I have to improve it seriously.
